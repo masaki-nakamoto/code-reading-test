@@ -20,6 +20,20 @@ public class UserService {
     return userMapper.findById(user.getId());
   }
 
+  // ユーザー退会
+  public void deactivateUser(Long userId) {
+    User user = userMapper.findById(userId);
+    if (user == null) {
+      throw new IllegalArgumentException("存在しません");
+    }
+    user.setDeleted(true);
+    userMapper.update(user);
+  }
+}
+
+public class LoginUser {
+  private final UserMapper userMapper;
+  private final PasswordEncoder passwordEncoder;
   // ログイン認証
   public User authenticate(LoginForm form) {
     User user = userMapper.findByEmail(form.getEmail());
@@ -33,7 +47,11 @@ public class UserService {
 
     return user;
   }
+}
 
+
+public class ActiveUserList{
+  private final UserMapper userMapper;
   // ユーザー一覧取得
   public List<User> getActiveUsers() {
     List<User> users = userMapper.findAll();
@@ -46,21 +64,12 @@ public class UserService {
     }
     return result;
   }
+}
 
-  // ユーザー退会
-  public void deactivateUser(Long userId) {
-    User user = userMapper.findById(userId);
-    if (user == null) {
-      throw new IllegalArgumentException("存在しません");
-    }
-
-    user.setDeleted(true);
-    userMapper.update(user);
-  }
-
+public class ExistEmail {
+  private final UserMapper userMapper;
   // メール存在チェック
   public boolean existsByEmail(String email) {
     return userMapper.findByEmail(email) != null;
   }
 }
-
