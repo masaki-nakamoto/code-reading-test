@@ -11,7 +11,7 @@ public class AssignmentTask {
   /*
    * パターン2
    */
-  public void sayHelloWithUsetName(User user) {
+  public void sayHelloWithUserName(User user) {
     System.out.println("Hello, " + user.getName());
   }
 
@@ -30,7 +30,7 @@ public class AssignmentTask {
   }
 
   /*
-   * パターン5: 
+   * パターン5:
    */
   public void printUserName(User user) {
     System.out.println(user.getName());
