@@ -17,10 +17,10 @@ public class VariableNaming {
     /*
      * パターン3
      */
-    int return = 100;
+    int fifthNum = 100;
 
     int totalResult = firstNum + secondNum;
-    int sum = thirdNum + forthNum + return;
+    int sum = thirdNum + forthNum + fifthNum;
 
     System.out.println(totalResult);
     System.out.println(sum);
