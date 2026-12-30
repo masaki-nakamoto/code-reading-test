@@ -5,24 +5,24 @@ public class VariableNaming {
     /*
      * パターン1
      */
-    int first_number = 10;
-    int Second_Number = 20;
+    int firstNum = 10;
+    int secondNum = 20;
 
     /*
      * パターン2
      */
-    int a = 5;
-    int x = 3;
+    int thirdNum = 5;
+    int fourthNum = 3;
 
     /*
      * パターン3
      */
-    int return = 100;
+    int fifthNum = 100;
 
-    int total_result = first_number + Second_Number;
-    int sum = a + x + return;
+    int totalResult = firstNum + secondNum;
+    int sum = thirdNum + forthNum + fifthNum;
 
-    System.out.println(total_result);
+    System.out.println(totalResult);
     System.out.println(sum);
   }
 }
