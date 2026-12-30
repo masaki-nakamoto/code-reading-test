@@ -12,7 +12,7 @@ public class VariableNaming {
      * パターン2
      */
     int thirdNum = 5;
-    int forthNum = 3;
+    int fourthNum = 3;
 
     /*
      * パターン3
